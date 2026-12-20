@@ -27,7 +27,7 @@ html:active, body:active, *:active {
 
 /* 平常狀態：只有圖片變黑白 */
 img {
-  filter: grayscale(100%);
+  filter: grayscale(90%);
   transition: filter 0.3s ease;
 }
 
